@@ -1,52 +1,19 @@
-# Hi there 👋
+# Hi there 👋🏾
 
-I’m an engineer with a background in contact center solutions, now focused on building skills in software development, cloud, and AI. I enjoy creating practical, end-to-end solutions that solve real business problems—especially when it involves automation, system integrations, and improving user experiences.
+I’m a budding developer who's tenacious about building cloud and AI-driven applications that create better user experiences and solve real business problems. My work has focused on system integrations, automation, conversational AI, and web-based solutions that combine scalable backend services with intuitive front-end design.
 
-## 💡 About Me
+## 👩🏾‍💻 What I'm working on
 
-Through years of hands-on integration work in Cisco environments, I’ve built a strong foundation in programming and system design. I’ve worked extensively with APIs, automation workflows, and data handling, developing solutions that connect platforms and streamline operations.
+At present, I’m upskilling through full-stack development coursework focused on modern web application development. My training includes front-end technologies such as HTML, CSS, JavaScript, React, and Redux, along with back-end development using Node.js, Express, PostgreSQL, and RESTful APIs. By the end of the program, I’ll be able to design and develop full-stack PERN applications that combine scalable back-end services with dynamic, user-friendly front-end experiences.
 
-## 🚀 Featured Project: Amazon Connect + AI Contact Center
+## 🚀 Featured Project: AI-powered Contact Center with Custom Customer Engagement Portal
 
-One of my key portfolio projects is an end-to-end Amazon Connect solution that demonstrates how modern cloud services can power intelligent customer experiences.
+One of my latest projects combines my previous contact center experience with my growing cloud, AI, and web development skill set to build a complete end-to-end customer engagement platform. The solution includes a customer engagement portal with an embedded chat UI, conversational AI powered by Amazon Lex, backend business logic using AWS Lambda, secure authentication with Amazon Cognito, and intelligent routing through Amazon Connect, all designed by yours truly. I also implemented API integrations, DynamoDB data storage, CloudWatch logging and monitoring, and responsive front-end functionality to create a production-style cloud application that delivers a seamless customer experience.
 
-**What this project includes:**
+## ☀️ Outside the IDE
 
-* 🤖 Conversational AI using Amazon Lex
-* ⚙️ Backend logic with AWS Lambda (Python + boto3)
-* 🗄️ Data storage and retrieval with DynamoDB
-* 📞 Intelligent routing and contact flows in Amazon Connect
-* 🧪 End-to-end testing scenarios and automation scripts
-* 📊 Monitoring and logging with CloudWatch
-
-This project is designed to mirror a real-world production environment, showcasing not just functionality, but also reliability, testing, and observability.
-
-## 🌱 What I’m Working Toward
-
-I’m actively transitioning into roles that blend my contact center expertise with software engineering and AI. I’m particularly interested in:
-
-* Cloud-native application development
-* Automation and workflow orchestration
-* AI-driven customer experience solutions
-* Scalable, event-driven architectures
+The gym is my second home. Music and local outdoor festivals keep me connected with my community. I've started back reading books again. Saturday mornings are for running, either 5 miles on a trail or a 10K race. 
 
 ## 🤝 Let’s Connect
 
-If you’re a recruiter, hiring manager, or fellow technologist interested in cloud, AI, or contact center innovation, I’d love to connect! Feel free to explore my repositories and reach out—always open to collaborating or discussing new opportunities!
-
-
-
-<!--
-**priscawhite/priscawhite** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+If you’re a recruiter, hiring manager, or fellow developer, I’d love to connect! Feel free to explore my repositories and reach out—always open to collaborating or discussing new opportunities!
