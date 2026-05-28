@@ -12,7 +12,7 @@ One of my latest projects combines my previous contact center experience with my
 
 ## ☀️ Outside the IDE
 
-The gym is my second home. Music and local outdoor festivals keep me connected with my community. I've started back reading books again. Saturday mornings are for running, either 5 miles on a trail or a 10K race. 
+The gym is my second home. Music and local outdoor festivals keep me connected with my community. I've started reading books again. Saturday mornings are for running, either 5 miles on a trail or a 10K race. 
 
 ## 🤝 Let’s Connect
 
